@@ -6,7 +6,11 @@
 
 .container{
     width: 85% ;
-    margin: 0 auto;
+    margin: 0px auto;
+    padding-top: 20px;
+}
+a{
+    display: inline-block;
 }
 .hea{
     background-image: url(./img/headerbg.png);
@@ -25,17 +29,14 @@
 .logo{
     float: left;
 }
-.logo a{
+.logo a {
     color: white;
     text-decoration: none;
-    display: inline-block;
+    font-size: 30px;
     text-transform: uppercase;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 20px;
+    font-family: Arial;
     font-weight: 100;
     letter-spacing: 1px;
-    margin: 10px 20px;
-
 }
 .main-nav{
     float: right;
@@ -48,14 +49,16 @@
 .main-nav ul li{
     display: inline;
 }
-.main-nav ul li a{
-    color: white;
+.main-nav ul li a {
     text-decoration: none;
-    display: inline-block;
+    margin-right: 15px;
+    font-size: 16px;
+    color: white;
     text-transform: uppercase;
-    font-family: Arial, Helvetica, sans-serif;
-    padding-right:15px ;
-    margin: 20px 0;
+    font-family: Arial;
+    font-weight: 100;
+    letter-spacing: 1px;
+    transition: all 1s;
 
 }
 .main-nav ul a:hover{
@@ -254,23 +257,15 @@ input[type=checkbox]{
     border: solid 1px #61c2f7;
 }
 .footer{
-    padding: 25px;
-    background-color: #eee;
-    text-align: right;
-}
-.footer p{
-    color:#9F9F9F;
-    text-align: left;
-    margin: 15px 60px ;
-    font-size: 20px;
+padding: 25px;
+background-color: #eee;
+text-align: right;
 }
 .footer a{
-
-   text-decoration: none;
-   font-size: 36px;
-   margin: 5px;
-   color: #61c2f7;
-   
+text-decoration: none;
+font-size: 36px;
+margin: 5px;
+color: #61c2f7;
 }
 .clear{
     clear: both;
